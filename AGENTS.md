@@ -38,7 +38,7 @@ Contexto exclusivo de `apps/landing`. No aplica al Core ni a los productos.
 ## Contenido y conversión
 - Posicionamiento: software a medida para ventas, inventario, agenda, cobros, producción y datos.
 - Secciones principales: `#inicio`, `#servicios`, `#proceso`, `#sistemas`, `#contacto`.
-- Navbar consistente en toda la landing: `Inicio`, `Sistemas`, `Soluciones`, `Quiénes somos`; `Sistemas` apunta a `/sistemas`, no a una sección interna que cambie entre páginas.
+- Navbar consistente en toda la landing: `Inicio`, `Soluciones`, `Sistemas`, `Quiénes somos`; `Soluciones` apunta a `/soluciones` y `Sistemas` a `/sistemas`, no a secciones internas que cambien entre páginas.
 - El formulario de contacto no tiene backend. `[data-mail-form]` arma un `mailto:` a `garayaa0606@gmail.com` usando `data-subject`.
 - Teléfono visible: `+56 9 5381 8617` (`tel:+56953818617`). No hay WhatsApp en la landing actual.
 - Un envío real requeriría endpoint propio, validación y antispam; no simular que el formulario “envía” sin backend.
