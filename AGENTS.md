@@ -14,7 +14,6 @@ Contexto exclusivo de `apps/landing`. No aplica al Core ni a los productos.
 - `public/assets/tailwind.css`: Tailwind v3.4.17 ya compilado.
 - `public/assets/landing.css`: CSS propio de la landing, se carga después de Tailwind.
 - `public/assets/site.js`: tabs de programas en `sistemas.html`.
-- `public/variantes/`: laboratorio de diseños. No es producción y no se commitea salvo pedido explícito.
 - `src/tailwind.css`: directivas fuente de Tailwind. No hay build configurado ni dependencias en `package.json`.
 - `src/server.mjs`: estáticos, URLs limpias (`/sistemas` → `sistemas.html`), redirects legacy y proxy `/api`.
 - `functions/api/[[path]].js`: proxy `/api/*` en Cloudflare Pages hacia `https://auth.amgdeveloper.cl`.
@@ -33,7 +32,7 @@ Contexto exclusivo de `apps/landing`. No aplica al Core ni a los productos.
 - Manual: `npm run deploy` (requiere Wrangler y credenciales).
 - Apex y `www` salen de este proyecto.
 - Tras desplegar, verificar `https://amgdeveloper.cl/`, `/assets/landing.css`, páginas públicas y assets. Cloudflare puede tardar unos segundos.
-- No commitear `.env`, `.wrangler/` ni `public/variantes/`.
+- No commitear `.env` ni `.wrangler/`.
 
 ## Contenido y conversión
 - Posicionamiento: software a medida para ventas, inventario, agenda, cobros, producción y datos.
@@ -70,8 +69,8 @@ Contexto exclusivo de `apps/landing`. No aplica al Core ni a los productos.
 - `git diff --check` puede mostrar solo warnings de CRLF en Windows; no son errores.
 
 ## Reglas de trabajo
-- Preservar el head de producción al promover variantes: SEO, canonical, OG/Twitter, JSON-LD, favicons y manifest.
-- La landing de producción usa `/assets/landing.css`, nunca `/variantes/*.css`.
+- Preservar el head de producción al cambiar la landing: SEO, canonical, OG/Twitter, JSON-LD, favicons y manifest.
+- La landing de producción usa `/assets/landing.css`.
 - No tocar el Core para cambios visuales de la landing.
 - No imprimir ni commitear secretos.
 - Commitear y desplegar solo cuando el usuario lo pida.
