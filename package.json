@@ -1,0 +1,16 @@
+{
+  "name": "@amg/landing",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Landing pública AMG (solo marketing/ventas, sin login ni plataforma).",
+  "scripts": {
+    "dev": "node src/server.mjs",
+    "build": "node -e \"console.log('landing: static, no build')\"",
+    "start": "node src/server.mjs",
+    "deploy": "wrangler pages deploy --project-name amg-landing --branch main"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

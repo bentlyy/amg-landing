@@ -1,0 +1,25 @@
+# Rutas de identidad: viven en el Core (auth.amgdeveloper.cl).
+/login            https://auth.amgdeveloper.cl/login            302
+/registro         https://auth.amgdeveloper.cl/registro         302
+/recuperar        https://auth.amgdeveloper.cl/recuperar        302
+/reset            https://auth.amgdeveloper.cl/reset            302
+/verificar-email  https://auth.amgdeveloper.cl/verificar-email  302
+/invitacion       https://auth.amgdeveloper.cl/invitacion       302
+
+# Legacy (equivalente a legacyRedirects en src/server.mjs).
+/prototipos               /sistemas#programas   301
+/prototipos-publicos      /sistemas#programas   301
+/prototipos.html          /sistemas#programas   301
+/prototipos-publicos.html /sistemas#programas   301
+/productos                /sistemas#programas   301
+/producto.html            /sistemas#programas   301
+/pagina-seo.html          /sistemas#programas   301
+/contacto                 /#contacto            301
+/contacto.html            /#contacto            301
+/mi-cuenta                /#mi-cuenta           301
+/cuenta.html              /#mi-cuenta           301
+/mis-aplicaciones         /#tus-aplicaciones    301
+/aplicaciones.html        /#tus-aplicaciones    301
+/contratar                /#apps-contratar      301
+/contratar.html           /#apps-contratar      301
+/auth.html                /login                301
