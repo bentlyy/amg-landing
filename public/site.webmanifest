@@ -1,7 +1,7 @@
 {
   "name": "AMG - Software operativo para negocios",
   "short_name": "AMG",
-  "description": "Suite de gestión, Taller Mecánico y Vitaria para clínicas. Una sola cuenta, dominios propios y datos aislados.",
+  "description": "Suite de gestión, Taller Mecánico y Vitaria para clínicas. Dominios propios y datos aislados.",
   "lang": "es-CL",
   "start_url": "/",
   "scope": "/",

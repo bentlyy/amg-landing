@@ -20,11 +20,6 @@ const types = {
   '.webp': 'image/webp', '.ico': 'image/x-icon', '.txt': 'text/plain; charset=utf-8', '.xml': 'application/xml; charset=utf-8',
 };
 
-const authRoutes = new Set([
-  '/login', '/registro', '/recuperar', '/reset', '/verificar-email', '/invitacion',
-]);
-const authAssets = new Set(['/assets/amg.css', '/assets/amg.js']);
-
 const legacyRedirects = {
   '/prototipos': '/sistemas#programas',
   '/prototipos-publicos': '/sistemas#programas',
@@ -35,13 +30,19 @@ const legacyRedirects = {
   '/pagina-seo.html': '/sistemas#programas',
   '/contacto': '/#contacto',
   '/contacto.html': '/#contacto',
-  '/mi-cuenta': '/#mi-cuenta',
-  '/cuenta.html': '/#mi-cuenta',
-  '/mis-aplicaciones': '/#tus-aplicaciones',
-  '/aplicaciones.html': '/#tus-aplicaciones',
-  '/contratar': '/#apps-contratar',
-  '/contratar.html': '/#apps-contratar',
-  '/auth.html': '/login',
+  '/mi-cuenta': '/',
+  '/cuenta.html': '/',
+  '/mis-aplicaciones': '/sistemas',
+  '/aplicaciones.html': '/sistemas',
+  '/contratar': '/#contacto',
+  '/contratar.html': '/#contacto',
+  '/auth.html': '/',
+  '/login': '/',
+  '/registro': '/',
+  '/recuperar': '/',
+  '/reset': '/',
+  '/verificar-email': '/',
+  '/invitacion': '/',
 };
 
 function send(res, status, body, headers = {}) {
@@ -116,15 +117,8 @@ const server = createServer(async (req, res) => {
       return send(res, 400, 'Solicitud inválida');
     }
 
-    const requestOrigin = `${req.headers['x-forwarded-proto'] || (req.socket.encrypted ? 'https' : 'http')}://${req.headers.host || 'localhost'}`;
-    const sameAuthOrigin = authPublicUrl === requestOrigin;
-
     if (pathname === '/api' || pathname.startsWith('/api/')) return proxyAuth(req, res, url);
-    if (authAssets.has(pathname)) return proxyAuth(req, res, url);
     if (pathname === '/health') return send(res, 200, 'ok');
-    if (authRoutes.has(pathname)) {
-      return sameAuthOrigin ? proxyAuth(req, res, url) : redirect(res, `${authPublicUrl}${pathname}${url.search}`);
-    }
     if (legacyRedirects[pathname]) return redirect(res, legacyRedirects[pathname], 301);
 
     if (pathname === '/') pathname = '/index.html';
