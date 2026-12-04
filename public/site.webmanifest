@@ -1,7 +1,7 @@
 {
-  "name": "AMG - Software operativo para negocios",
+  "name": "AMG - Software a medida para tu operación",
   "short_name": "AMG",
-  "description": "Suite de gestión, Taller Mecánico y Vitaria para clínicas. Dominios propios y datos aislados.",
+  "description": "Diseñamos software a medida para ventas, inventario, agenda, cobros, producción y datos.",
   "lang": "es-CL",
   "start_url": "/",
   "scope": "/",
@@ -10,19 +10,19 @@
   "theme_color": "#06080a",
   "icons": [
     {
-      "src": "/favicon.svg",
+      "src": "/favicon-amg.svg",
       "sizes": "any",
       "type": "image/svg+xml",
       "purpose": "any"
     },
     {
-      "src": "/icon-512.png",
+      "src": "/icon-512-amg.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "/apple-touch-icon.png",
+      "src": "/apple-touch-icon-amg.png",
       "sizes": "180x180",
       "type": "image/png"
     }
