@@ -27,3 +27,9 @@ body,body.amg-architectural,button,input,textarea,select,[class*="font-"]{font-f
 #servicios .service-toggle{margin-top:auto;padding-top:18px}
 .v8-list li{display:list-item;list-style:disc;margin-left:1em;padding-left:.2em}
 @media(max-width:480px){#servicios .amg-service-card{min-height:260px;padding:24px;padding-top:36px}#servicios .service-title{font-size:20px}#servicios .service-copy{width:68%;max-width:68%}}
+
+/* Final option 01: scale against card HEIGHT, not width. Visible ink begins near 9% from top and extends below the card. */
+#servicios .amg-service-card{padding-top:clamp(36px,4.2vw,68px);--art-left:70%;--art-top:8%;--art-height:155%;}
+#servicios .service-ink{width:auto;height:var(--art-height);aspect-ratio:264/396;left:var(--art-left);top:var(--art-top);transform:translate(calc(-1 * var(--art-x)),calc(-1 * var(--art-y)));background-size:100% 100%;}
+#servicios .service-copy{width:66%;max-width:66%}
+@media(max-width:480px){#servicios .amg-service-card{padding-top:36px;--art-height:140%;--art-left:74%}#servicios .service-copy{width:69%;max-width:69%}}
