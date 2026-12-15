@@ -4,12 +4,20 @@
 #servicios .amg-service-card>div:first-child{position:relative;z-index:1}
 #servicios .service-copy{position:relative;z-index:1;display:flex;flex-direction:column;flex:1;min-width:0;width:calc((100% + 4rem) * (1 - .25) - 2rem - 12px);max-width:100%;overflow-wrap:anywhere;transition:width 300ms ease}
 #servicios .is-open .service-copy{width:calc((100% + 4rem) * (1 - .35) - 2rem - 12px)}
-#servicios .service-ink{position:absolute;z-index:0;right:1%;bottom:8px;top:108px;width:calc(var(--ink-width) - 2%);background-image:var(--ink);background-size:contain;background-position:right bottom;background-repeat:no-repeat;pointer-events:none;transition:width 300ms ease}
+#servicios .service-ink{position:absolute;z-index:0;right:1%;bottom:1%;top:0;width:calc(var(--ink-width) - 2%);background-image:var(--ink);background-size:contain;background-position:right top;background-repeat:no-repeat;pointer-events:none;transition:width 300ms ease}
 #servicios .service-toggle{align-self:flex-start;margin-top:18px;font-size:13px;font-weight:600;display:inline-flex;gap:8px;align-items:center;text-align:left}
 #servicios .service-toggle:focus-visible{outline:2px solid currentColor;outline-offset:4px}
 #servicios .service-extra{margin-top:16px;padding-top:14px;border-top:1px solid #b5b7ad70;font-size:14px;line-height:1.6;color:#45494b}
 #servicios .service-extra[hidden]{display:none}
 #servicios .amg-chips{margin-top:auto}
 @media(max-width:1050px) and (min-width:768px){#servicios .grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:480px){#servicios .amg-service-card{padding:20px}#servicios .service-copy{width:calc((100% + 40px)*.75 - 32px)}#servicios .is-open .service-copy{width:calc((100% + 40px)*.65 - 32px)}#servicios .service-ink{top:93px}}
+@media(max-width:480px){#servicios .amg-service-card{padding:20px}#servicios .service-copy{width:calc((100% + 40px)*.75 - 32px)}#servicios .is-open .service-copy{width:calc((100% + 40px)*.65 - 32px)}}
 @media(prefers-reduced-motion:reduce){#servicios .service-copy,#servicios .service-ink{transition:none}}
+
+#servicios .service-ink{top:calc(var(--ink-top, 82px) + 12px);background-size:100% 100%;background-size:contain;background-position:right top}
+/* Full-height vector composition; no raster scaling or live filters. */
+#servicios .service-ink{top:calc(var(--ink-top,82px) + 12px);bottom:10px;right:10px;width:calc(var(--ink-width) - 20px);background-size:100% 100%;background-position:center;transition:none}
+#servicios .service-copy{transition:none;flex:0 0 auto}
+#servicios .amg-service-card .amg-chips{margin-top:20px}
+#servicios .grid{align-items:stretch}
+#servicios .amg-service-card{transition:none}
