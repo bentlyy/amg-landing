@@ -76,8 +76,8 @@ footer a {
   --v8-line-strong: rgba(68, 71, 74, 0.28);
   --v8-muted: #44474a;
   --v8-muted-2: #6b6e71;
-  --v8-mono: "JetBrains Mono", monospace;
-  --v8-sans: "Plus Jakarta Sans", sans-serif;
+  --v8-mono: "Manrope", sans-serif;
+  --v8-sans: "Manrope", sans-serif;
 }
 
 .v8-wrap {

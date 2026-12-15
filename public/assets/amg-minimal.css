@@ -1,0 +1,29 @@
+/* Shared AMG editorial typography and functional iconography. */
+:root{--amg-font:Manrope,Arial,sans-serif}
+body,body.amg-architectural,button,input,textarea,select,[class*="font-"]{font-family:var(--amg-font)!important}
+.amg-ui-icon{display:inline-block;width:18px;height:18px;flex:none;vertical-align:middle;background:currentColor;mask:var(--amg-icon) center/contain no-repeat;-webkit-mask:var(--amg-icon) center/contain no-repeat}
+.detail-close .amg-ui-icon{width:22px;height:22px}
+#servicios .service-meta,.detail-meta .service-meta{display:flex;align-items:center;justify-content:flex-start;margin-bottom:22px;min-height:20px;letter-spacing:.08em}
+#servicios .service-title{font-size:clamp(23px,1.8vw,30px);font-weight:600;line-height:1.2;letter-spacing:-.035em;margin-bottom:12px;overflow-wrap:normal}
+#servicios .service-copy>p{font-size:15px;line-height:1.65;overflow-wrap:normal}
+#servicios .service-copy{flex:1;display:flex;flex-direction:column}
+#servicios .service-toggle{margin-top:auto;padding-top:22px}
+#servicios .amg-service-card{min-height:300px;display:flex;flex-direction:column}
+/* Card edge is the only artwork clipping boundary. */
+#servicios .amg-service-card{overflow:hidden;isolation:isolate;min-height:336px;padding:clamp(24px,2.35vw,32px);padding-top:clamp(42px,6vw,104px);height:auto}
+#servicios .service-copy{width:74%;max-width:74%;flex:1;z-index:1}
+#servicios .service-title{font-size:clamp(20px,1.42vw,24px);line-height:1.25}
+#servicios .service-copy>p{font-size:15px;line-height:1.5}
+/* Option 01: enlarged vertical artwork, anchored by its visible left/top bounds.
+   Only the rounded card clips the artwork; the SVG itself remains unchanged. */
+#servicios .amg-service-card{--art-left:70%;--art-top:11%;--art-width:49.6%;--art-x:8.33%;--art-y:11.36%}
+#servicios .amg-service-card:nth-child(2){--art-x:18.56%;--art-y:7.58%}
+#servicios .amg-service-card:nth-child(3){--art-x:5.30%;--art-y:14.65%}
+#servicios .amg-service-card:nth-child(4){--art-x:7.58%;--art-y:10.86%}
+#servicios .amg-service-card:nth-child(5){--art-x:5.68%;--art-y:.51%}
+#servicios .amg-service-card:nth-child(6){--art-x:1.52%;--art-y:11.36%}
+#servicios .service-ink{left:var(--art-left);top:var(--art-top);right:auto;bottom:auto;width:var(--art-width);height:auto;aspect-ratio:264/396;transform:translate(calc(-1 * var(--art-x)),calc(-1 * var(--art-y)));background-size:contain;background-position:left top;transition:none}
+#servicios .service-copy{width:68%;max-width:68%}
+#servicios .service-toggle{margin-top:auto;padding-top:18px}
+.v8-list li{display:list-item;list-style:disc;margin-left:1em;padding-left:.2em}
+@media(max-width:480px){#servicios .amg-service-card{min-height:260px;padding:24px;padding-top:36px}#servicios .service-title{font-size:20px}#servicios .service-copy{width:68%;max-width:68%}}

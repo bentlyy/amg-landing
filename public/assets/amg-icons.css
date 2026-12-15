@@ -1,0 +1,6 @@
+/* AMG calligraphic icon library: local vector masks, no runtime drawing. */
+.amg-ink-icon { display:inline-block; width:26px; height:26px; flex:none; vertical-align:middle; background: #111; mask:var(--amg-icon) center / contain no-repeat; -webkit-mask:var(--amg-icon) center / contain no-repeat; font-size:0!important; line-height:1; }
+.amg-ink-icon.amg-functional {width:18px;height:18px;background:currentColor;}
+.amg-icon-holder {background:transparent!important;border-color:transparent!important;box-shadow:none!important;}
+.amg-ink-icon.amg-on-dark {background:currentColor;}
+.detail-close .amg-ink-icon {width:22px;height:22px;}

@@ -3,7 +3,7 @@
 .arch-glass:after{inset:0;opacity:.8;background:linear-gradient(125deg,transparent 18%,#fff3 19%,transparent 24%,transparent 72%,#fff8 76%,transparent 82%)}
 
 
-.amg-architectural{background:#e9e9e2;color:#151716;font-family:'Plus Jakarta Sans',Arial,sans-serif}
+.amg-architectural{background:#e9e9e2;color:#151716;font-family:'Manrope',Arial,sans-serif}
 .amg-architectural>header{background:#f5f5ef!important;box-shadow:0 1px 0 #777b7020}
 .amg-architectural>footer{background:#e5e7df!important}
 .arch-section{--frame:min(calc(100% - 96px),1240px);--glass-opacity:.8;--height:210px;--top:12px;--bottom:20px;--edge:#d6d7cf;position:relative;isolation:isolate;background:transparent!important;border:0!important;padding-block:clamp(48px,5vw,76px)!important;scroll-margin-top:84px}
@@ -29,7 +29,7 @@
 
 .arch-section#programas>.arch-layer{height:auto;bottom:0}.arch-section#programas .programa-vista .arch-section{background:#e9e9e2!important}.arch-glass:after{content:"";position:absolute;pointer-events:none}
 /* Robust fallback when the external font is unavailable. */
-.amg-architectural [class*="font-body"],.amg-architectural [class*="font-headline"],.amg-architectural .font-display-hero,.amg-architectural .font-label-caps{font-family:'Plus Jakarta Sans',Arial,sans-serif}
+.amg-architectural [class*="font-body"],.amg-architectural [class*="font-headline"],.amg-architectural .font-display-hero,.amg-architectural .font-label-caps{font-family:'Manrope',Arial,sans-serif}
 .arch-section#programas>.arch-layer{bottom:0;height:auto}
 @media(min-width:1100px){#inicio{--frame:min(800px,calc(100% - 96px))}#servicios{padding-top:42px!important}}
 
