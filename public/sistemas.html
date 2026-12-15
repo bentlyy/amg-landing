@@ -95,8 +95,10 @@ footer a { min-height: 24px; display: inline-flex; align-items: center; }
 ]}
 </script>
 <link rel="stylesheet" href="/assets/tailwind.css"/>
+<link rel="stylesheet" href="/assets/architectural.css"/>
+<link rel="stylesheet" href="/assets/gallery.css?v=concrete1"/>
 </head>
-<body class="bg-background text-on-surface antialiased selection:bg-surface-container-high selection:text-primary min-h-screen flex flex-col justify-between">
+<body class="amg-architectural bg-background text-on-surface antialiased selection:bg-surface-container-high selection:text-primary min-h-screen flex flex-col justify-between">
 <!-- ========================================== -->
 <!-- 1. TOP NAVBAR (Shared Component Mapping)  -->
 <!-- ========================================== -->
@@ -148,15 +150,15 @@ footer a { min-height: 24px; display: inline-flex; align-items: center; }
 </div>
 </nav>
 </header>
-<main>
+<main class="gallery-ready" data-gallery="sistemas">
 <!-- ========================================== -->
 <!-- 2a. SISTEMAS (hub central de todos los sistemas AMG)      -->
 <!-- ============================================================ -->
 <!-- ============================================================ -->
 <!-- 2a. SISTEMAS (hub central: tabs que cambian el panel)       -->
 <!-- ============================================================ -->
-<section class="py-margin-desktop bg-surface-container-low/70 border-t border-b border-outline-variant/30 scroll-mt-20" id="programas">
-<div class="max-w-7xl mx-auto px-gutter-desktop">
+<section class="arch-section py-margin-desktop bg-surface-container-low/70 border-t border-b border-outline-variant/30 scroll-mt-20" id="programas" data-arch="wide"><div class="arch-layer" aria-hidden="true"><span class="arch-grid"></span><span class="arch-frame"></span><span class="arch-rail left"><span class="arch-glass"></span><span class="arch-glass lower"></span></span><span class="arch-rail right"><span class="arch-glass"></span><span class="arch-glass lower"></span></span></div>
+<div class="arch-content max-w-7xl mx-auto px-gutter-desktop">
 <div class="text-center max-w-3xl mx-auto mb-12">
 <div class="inline-flex items-center gap-2 mb-3">
 <span aria-hidden="true" class="w-2 h-2 rounded-full bg-primary"></span>
@@ -231,11 +233,13 @@ footer a { min-height: 24px; display: inline-flex; align-items: center; }
 </div>
 </div>
 
+</section>
+
 <!-- Panel del programa activo: cada programa contiene TODA su informacion -->
 <div id="programa-panel" class="mt-10">
 <div class="programa-vista" data-programa="suite">
-<section class="py-margin-desktop bg-background scroll-mt-20" id="herramientas" data-programa="suite">
-<div class="max-w-7xl mx-auto px-gutter-desktop">
+<section class="arch-section py-margin-desktop bg-background scroll-mt-20" id="herramientas" data-programa="suite" data-arch="product"><div class="arch-layer" aria-hidden="true"><span class="arch-grid"></span><span class="arch-frame"></span><span class="arch-rail left"><span class="arch-glass"></span><span class="arch-glass lower"></span></span><span class="arch-rail right"><span class="arch-glass"></span><span class="arch-glass lower"></span></span></div>
+<div class="arch-content max-w-7xl mx-auto px-gutter-desktop">
 <!-- Section Header -->
 <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6">
 <div>
@@ -611,8 +615,8 @@ footer a { min-height: 24px; display: inline-flex; align-items: center; }
 </div>
 </div>
 </section>
-<section class="py-margin-desktop bg-surface-container-low/70 border-t border-b border-outline-variant/30 scroll-mt-20" id="combinaciones" data-programa="suite">
-<div class="max-w-7xl mx-auto px-gutter-desktop">
+<section class="arch-section py-margin-desktop bg-surface-container-low/70 border-t border-b border-outline-variant/30 scroll-mt-20" id="combinaciones" data-programa="suite" data-arch="process"><div class="arch-layer" aria-hidden="true"><span class="arch-grid"></span><span class="arch-frame"></span><span class="arch-rail left"><span class="arch-glass"></span><span class="arch-glass lower"></span></span><span class="arch-rail right"><span class="arch-glass"></span><span class="arch-glass lower"></span></span></div>
+<div class="arch-content max-w-7xl mx-auto px-gutter-desktop">
 <div class="max-w-2xl mb-12">
 <div class="inline-flex items-center gap-2 mb-2">
 <span aria-hidden="true" class="w-2 h-2 rounded-full bg-secondary"></span>
@@ -689,9 +693,9 @@ footer a { min-height: 24px; display: inline-flex; align-items: center; }
 </div>
 </div>
 </div>
-</section><section class="py-margin-desktop bg-surface scroll-mt-20 border-b border-outline-variant/30" id="acceso-suite">
+</section><section class="arch-section py-margin-desktop bg-surface scroll-mt-20 border-b border-outline-variant/30" id="acceso-suite" data-arch="close"><div class="arch-layer" aria-hidden="true"><span class="arch-grid"></span><span class="arch-frame"></span><span class="arch-rail left"><span class="arch-glass"></span><span class="arch-glass lower"></span></span><span class="arch-rail right"><span class="arch-glass"></span><span class="arch-glass lower"></span></span></div>
 <!-- Los valores de los planes ya no se publican en el landing: se confirman desde el panel o por WhatsApp/CTA. -->
-<div class="max-w-7xl mx-auto px-gutter-desktop">
+<div class="arch-content max-w-7xl mx-auto px-gutter-desktop">
 <div class="max-w-2xl mb-12">
 <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-surface-container border border-outline-variant/60 shadow-sm mb-4">
 <span class="text-label-caps font-label-caps text-on-surface-variant">ACCESO A LA SUITE</span>
@@ -797,8 +801,8 @@ O por correo
 </section>
 </div>
 <div class="programa-vista hidden" data-programa="taller">
-<section class="py-margin-desktop bg-surface-container-low/70 border-t border-b border-outline-variant/30 scroll-mt-20" id="sistemas" data-programa="taller">
-<div class="max-w-7xl mx-auto px-gutter-desktop">
+<section class="arch-section py-margin-desktop bg-surface-container-low/70 border-t border-b border-outline-variant/30 scroll-mt-20" id="sistemas" data-programa="taller" data-arch="product"><div class="arch-layer" aria-hidden="true"><span class="arch-grid"></span><span class="arch-frame"></span><span class="arch-rail left"><span class="arch-glass"></span><span class="arch-glass lower"></span></span><span class="arch-rail right"><span class="arch-glass"></span><span class="arch-glass lower"></span></span></div>
+<div class="arch-content max-w-7xl mx-auto px-gutter-desktop">
 <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6">
 <div>
 <div class="inline-flex items-center gap-2 mb-2">
@@ -889,8 +893,8 @@ O por correo
 </div>
 </div>
 </section>
-<section class="py-margin-desktop bg-surface scroll-mt-20" id="acceso-taller" data-programa="taller">
-<div class="max-w-7xl mx-auto px-gutter-desktop">
+<section class="arch-section py-margin-desktop bg-surface scroll-mt-20" id="acceso-taller" data-programa="taller" data-arch="close"><div class="arch-layer" aria-hidden="true"><span class="arch-grid"></span><span class="arch-frame"></span><span class="arch-rail left"><span class="arch-glass"></span><span class="arch-glass lower"></span></span><span class="arch-rail right"><span class="arch-glass"></span><span class="arch-glass lower"></span></span></div>
+<div class="arch-content max-w-7xl mx-auto px-gutter-desktop">
 <div class="max-w-2xl mb-12">
 <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-surface-container border border-outline-variant/60 shadow-sm mb-4">
 <span class="text-label-caps font-label-caps text-on-surface-variant">ACCESO · TALLER AMG</span>
@@ -985,8 +989,8 @@ Pagas en el checkout seguro de Mercado Pago. El acceso se activa apenas se confi
 </section>
 </div>
 <div class="programa-vista hidden" data-programa="vitaria">
-<section class="py-margin-desktop bg-background border-t border-outline-variant/30 scroll-mt-20" id="vitaria" data-programa="vitaria">
-<div class="max-w-7xl mx-auto px-gutter-desktop">
+<section class="arch-section py-margin-desktop bg-background border-t border-outline-variant/30 scroll-mt-20" id="vitaria" data-programa="vitaria" data-arch="product"><div class="arch-layer" aria-hidden="true"><span class="arch-grid"></span><span class="arch-frame"></span><span class="arch-rail left"><span class="arch-glass"></span><span class="arch-glass lower"></span></span><span class="arch-rail right"><span class="arch-glass"></span><span class="arch-glass lower"></span></span></div>
+<div class="arch-content max-w-7xl mx-auto px-gutter-desktop">
 <!-- Section Header -->
 <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6">
 <div class="max-w-2xl">
@@ -1195,8 +1199,8 @@ Pagas en el checkout seguro de Mercado Pago. El acceso se activa apenas se confi
 </div>
 </div>
 </section>
-<section class="py-margin-desktop bg-surface scroll-mt-20" id="acceso-vitaria" data-programa="vitaria">
-<div class="max-w-7xl mx-auto px-gutter-desktop">
+<section class="arch-section py-margin-desktop bg-surface scroll-mt-20" id="acceso-vitaria" data-programa="vitaria" data-arch="close"><div class="arch-layer" aria-hidden="true"><span class="arch-grid"></span><span class="arch-frame"></span><span class="arch-rail left"><span class="arch-glass"></span><span class="arch-glass lower"></span></span><span class="arch-rail right"><span class="arch-glass"></span><span class="arch-glass lower"></span></span></div>
+<div class="arch-content max-w-7xl mx-auto px-gutter-desktop">
 <div class="max-w-2xl mb-12">
 <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-surface-container border border-outline-variant/60 shadow-sm mb-4">
 <span class="text-label-caps font-label-caps text-on-surface-variant">ACCESO · VITARIA</span>
@@ -1296,7 +1300,6 @@ Pagas en el checkout seguro de Mercado Pago. El acceso se activa apenas se confi
 </section>
 </div>
 </div>
-</section>
 
 <!-- ============================================================ -->
 <!-- ============================================================ -->
@@ -1408,4 +1411,7 @@ Pagas en el checkout seguro de Mercado Pago. El acceso se activa apenas se confi
   </script>
 
 <script src="/assets/site.js" defer></script>
+<script>(()=>{function align(){document.querySelectorAll('.arch-layer').forEach(layer=>{const grid=layer.querySelector('.arch-grid');if(!grid)return;const r=grid.getBoundingClientRect();const cell=parseFloat(getComputedStyle(grid).backgroundSize);if(!cell)return;const origin=(r.width%cell)/2;layer.querySelectorAll('.arch-glass').forEach(g=>{const b=g.getBoundingClientRect();g.style.setProperty('--grid-x',`${origin-(b.left-r.left)-g.clientLeft}px`);g.style.setProperty('--grid-y',`${-(b.top-r.top)-g.clientTop}px`)})})}let pending=false;function schedule(){if(pending)return;pending=true;requestAnimationFrame(()=>{pending=false;align()})}addEventListener('resize',schedule);addEventListener('load',schedule);if(document.fonts)document.fonts.ready.then(schedule);const ro=new ResizeObserver(schedule);document.querySelectorAll('.arch-layer').forEach(x=>ro.observe(x));schedule()})();</script>
+<script src="/assets/silver-smoke.js" defer></script>
+<script src="/assets/gallery.js" defer></script>
 </body></html>

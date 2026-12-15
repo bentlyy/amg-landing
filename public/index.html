@@ -38,8 +38,11 @@
 {"@type":"WebPage","@id":"https://amgdeveloper.cl/#webpage","url":"https://amgdeveloper.cl/","name":"AMG - Software a medida para tu operación","description":"Diseñamos software a medida para ventas, inventario, agenda, cobros, producción y datos. Un equipo directo, del problema al sistema funcionando.","isPartOf":{"@id":"https://amgdeveloper.cl/#sitio"},"about":{"@id":"https://amgdeveloper.cl/#organizacion"},"inLanguage":"es-CL"}
 ]}
 </script>
+<link rel="stylesheet" href="/assets/architectural.css"/>
+<link rel="stylesheet" href="/assets/gallery.css?v=concrete1"/>
+<link rel="stylesheet" href="/assets/services-art.css?v=1"/>
 </head>
-<body class="bg-background text-on-surface antialiased selection:bg-surface-container-high selection:text-primary min-h-screen flex flex-col justify-between">
+<body class="amg-architectural bg-background text-on-surface antialiased selection:bg-surface-container-high selection:text-primary min-h-screen flex flex-col justify-between">
 <header class="sticky top-0 z-50 bg-surface dark:bg-primary-container shadow-sm dark:shadow-none border-b border-outline-variant/40 dark:border-outline/20 backdrop-blur-md bg-opacity-95">
 <nav aria-label="Navegación principal" class="max-w-7xl mx-auto px-gutter-desktop py-space-md flex items-center justify-between w-full">
 <a class="flex items-center gap-3 text-headline-sm font-headline-sm text-primary dark:text-inverse-primary tracking-tight font-semibold group focus:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-lg p-1" href="/">
@@ -74,9 +77,9 @@
 </div>
 </nav>
 </header>
-<main>
-<section class="bg-surface-container-low/70 border-b border-outline-variant/30 scroll-mt-20" id="inicio">
-<div class="max-w-7xl mx-auto px-gutter-desktop py-margin-desktop">
+<main class="gallery-ready" data-gallery="index">
+<section class="arch-section bg-surface-container-low/70 border-b border-outline-variant/30 scroll-mt-20" id="inicio" data-arch="hero"><div class="arch-layer" aria-hidden="true"><span class="arch-grid"></span><span class="arch-frame"></span><span class="arch-rail left"><span class="arch-glass"></span><span class="arch-glass lower"></span></span><span class="arch-rail right"><span class="arch-glass"></span><span class="arch-glass lower"></span></span></div>
+<div class="arch-content max-w-7xl mx-auto px-gutter-desktop py-margin-desktop">
 <div class="text-center max-w-3xl mx-auto">
 <div class="inline-flex items-center gap-2 mb-4">
 <span aria-hidden="true" class="w-2 h-2 rounded-full bg-primary"></span>
@@ -109,8 +112,8 @@
 </div>
 </div>
 </section>
-<section class="py-margin-desktop bg-surface-container-low/70 border-b border-outline-variant/30 scroll-mt-20" id="servicios">
-<div class="max-w-7xl mx-auto px-gutter-desktop">
+<section class="arch-section py-margin-desktop bg-surface-container-low/70 border-b border-outline-variant/30 scroll-mt-20" id="servicios" data-arch="wide"><div class="arch-layer" aria-hidden="true"><span class="arch-grid"></span><span class="arch-frame"></span><span class="arch-rail left"><span class="arch-glass"></span><span class="arch-glass lower"></span></span><span class="arch-rail right"><span class="arch-glass"></span><span class="arch-glass lower"></span></span></div>
+<div class="arch-content max-w-7xl mx-auto px-gutter-desktop">
 <div class="text-center max-w-2xl mx-auto mb-12">
 <div class="inline-flex items-center gap-2 mb-3">
 <span aria-hidden="true" class="w-2 h-2 rounded-full bg-primary"></span>
@@ -125,66 +128,66 @@
 <span class="w-12 h-12 rounded-2xl bg-indigo-50 text-indigo-800 border border-indigo-200/70 flex items-center justify-center"><span aria-hidden="true" class="material-symbols-outlined ">widgets</span></span>
 <span class="text-label-mono-xs font-label-mono-xs text-on-surface-variant tracking-wider">OPERACIÓN</span>
 </div>
-<h3 class="text-headline-sm font-headline-sm text-primary mb-2">Sistemas de gestión a medida</h3>
+<div class="service-copy"><h3 class="text-headline-sm font-headline-sm text-primary mb-2">Sistemas de gestión a medida</h3>
 <p class="text-body-sm font-body-sm text-on-surface-variant leading-relaxed">Pedidos, inventario, producción, agenda, órdenes de trabajo y cobros en un flujo diseñado para cómo trabaja tu equipo.</p>
 <div class="flex flex-wrap gap-2 amg-chips"><span class="inline-flex items-center rounded-full border border-outline-variant/60 bg-surface-container-low px-3 py-1 text-label-mono-xs font-label-mono-xs text-on-surface-variant">Pedidos</span><span class="inline-flex items-center rounded-full border border-outline-variant/60 bg-surface-container-low px-3 py-1 text-label-mono-xs font-label-mono-xs text-on-surface-variant">Inventario</span><span class="inline-flex items-center rounded-full border border-outline-variant/60 bg-surface-container-low px-3 py-1 text-label-mono-xs font-label-mono-xs text-on-surface-variant">Órdenes</span></div>
 
-</article>
+<div class="service-extra" id="service-extra-1" hidden><p>Configuramos flujos de trabajo, perfiles de acceso y trazabilidad de pedidos. Centralizamos registros para reducir tareas manuales.</p></div><button type="button" class="service-toggle" aria-expanded="false" aria-controls="service-extra-1">Ver más <span aria-hidden="true">+</span></button></div><span class="service-ink" aria-hidden="true" style="--ink:url(/assets/service-ink-1.webp)"></span></article>
 <article class="p-8 bg-surface-container-lowest rounded-2xl border border-outline-variant/50 bento-shadow amg-service-card">
 <div class="flex items-center justify-between gap-4 mb-6">
 <span class="w-12 h-12 rounded-2xl bg-amber-50 text-amber-900 border border-amber-200/70 flex items-center justify-center"><span aria-hidden="true" class="material-symbols-outlined ">public</span></span>
 <span class="text-label-mono-xs font-label-mono-xs text-on-surface-variant tracking-wider">CLIENTES</span>
 </div>
-<h3 class="text-headline-sm font-headline-sm text-primary mb-2">Portales y autoservicio</h3>
+<div class="service-copy"><h3 class="text-headline-sm font-headline-sm text-primary mb-2">Portales y autoservicio</h3>
 <p class="text-body-sm font-body-sm text-on-surface-variant leading-relaxed">Tus clientes consultan, solicitan y hacen seguimiento sin depender de llamadas o correos.</p>
 <div class="flex flex-wrap gap-2 amg-chips"><span class="inline-flex items-center rounded-full border border-outline-variant/60 bg-surface-container-low px-3 py-1 text-label-mono-xs font-label-mono-xs text-on-surface-variant">Seguimiento</span><span class="inline-flex items-center rounded-full border border-outline-variant/60 bg-surface-container-low px-3 py-1 text-label-mono-xs font-label-mono-xs text-on-surface-variant">Documentos</span><span class="inline-flex items-center rounded-full border border-outline-variant/60 bg-surface-container-low px-3 py-1 text-label-mono-xs font-label-mono-xs text-on-surface-variant">Pagos</span></div>
 
-</article>
+<div class="service-extra" id="service-extra-2" hidden><p>Creamos espacios para consultar estados, descargar documentos y enviar solicitudes. Las notificaciones pueden acompañar cada etapa.</p></div><button type="button" class="service-toggle" aria-expanded="false" aria-controls="service-extra-2">Ver más <span aria-hidden="true">+</span></button></div><span class="service-ink" aria-hidden="true" style="--ink:url(/assets/service-ink-2.webp)"></span></article>
 <article class="p-8 bg-surface-container-lowest rounded-2xl border border-outline-variant/50 bento-shadow amg-service-card">
 <div class="flex items-center justify-between gap-4 mb-6">
 <span class="w-12 h-12 rounded-2xl bg-teal-50 text-teal-900 border border-teal-200/70 flex items-center justify-center"><span aria-hidden="true" class="material-symbols-outlined ">monitoring</span></span>
 <span class="text-label-mono-xs font-label-mono-xs text-on-surface-variant tracking-wider">DATOS</span>
 </div>
-<h3 class="text-headline-sm font-headline-sm text-primary mb-2">Paneles e indicadores</h3>
+<div class="service-copy"><h3 class="text-headline-sm font-headline-sm text-primary mb-2">Paneles e indicadores</h3>
 <p class="text-body-sm font-body-sm text-on-surface-variant leading-relaxed">Una fuente confiable para decidir: ventas, márgenes, tiempos y carga de trabajo.</p>
 
 
-</article>
+<div class="service-extra" id="service-extra-3" hidden><p>Definimos indicadores junto a tu equipo, con filtros por período, área o responsable y vistas adaptadas a cada perfil.</p></div><button type="button" class="service-toggle" aria-expanded="false" aria-controls="service-extra-3">Ver más <span aria-hidden="true">+</span></button></div><span class="service-ink" aria-hidden="true" style="--ink:url(/assets/service-ink-3.webp)"></span></article>
 <article class="p-8 bg-surface-container-lowest rounded-2xl border border-outline-variant/50 bento-shadow amg-service-card">
 <div class="flex items-center justify-between gap-4 mb-6">
 <span class="w-12 h-12 rounded-2xl bg-indigo-50 text-indigo-800 border border-indigo-200/70 flex items-center justify-center"><span aria-hidden="true" class="material-symbols-outlined ">handshake</span></span>
 <span class="text-label-mono-xs font-label-mono-xs text-on-surface-variant tracking-wider">CONEXIONES</span>
 </div>
-<h3 class="text-headline-sm font-headline-sm text-primary mb-2">Integraciones</h3>
+<div class="service-copy"><h3 class="text-headline-sm font-headline-sm text-primary mb-2">Integraciones</h3>
 <p class="text-body-sm font-body-sm text-on-surface-variant leading-relaxed">Conectamos pagos, facturación, correo, mensajería y sistemas existentes.</p>
 
 
-</article>
+<div class="service-extra" id="service-extra-4" hidden><p>Diseñamos conexiones mediante APIs y automatizaciones, con validación de datos y seguimiento de errores.</p></div><button type="button" class="service-toggle" aria-expanded="false" aria-controls="service-extra-4">Ver más <span aria-hidden="true">+</span></button></div><span class="service-ink" aria-hidden="true" style="--ink:url(/assets/service-ink-4.webp)"></span></article>
 <article class="p-8 bg-surface-container-lowest rounded-2xl border border-outline-variant/50 bento-shadow amg-service-card">
 <div class="flex items-center justify-between gap-4 mb-6">
 <span class="w-12 h-12 rounded-2xl bg-amber-50 text-amber-900 border border-amber-200/70 flex items-center justify-center"><span aria-hidden="true" class="material-symbols-outlined ">support_agent</span></span>
 <span class="text-label-mono-xs font-label-mono-xs text-on-surface-variant tracking-wider">EVOLUCIÓN</span>
 </div>
-<h3 class="text-headline-sm font-headline-sm text-primary mb-2">Soporte y mejoras</h3>
+<div class="service-copy"><h3 class="text-headline-sm font-headline-sm text-primary mb-2">Soporte y mejoras</h3>
 <p class="text-body-sm font-body-sm text-on-surface-variant leading-relaxed">El sistema se mantiene, se mide y se prioriza según el uso real.</p>
 
 
-</article>
+<div class="service-extra" id="service-extra-5" hidden><p>Revisamos incidencias, rendimiento y necesidades nuevas. Priorizamos mejoras según su impacto en la operación.</p></div><button type="button" class="service-toggle" aria-expanded="false" aria-controls="service-extra-5">Ver más <span aria-hidden="true">+</span></button></div><span class="service-ink" aria-hidden="true" style="--ink:url(/assets/service-ink-5.webp)"></span></article>
 <article class="p-8 bg-surface-container-lowest rounded-2xl border border-outline-variant/50 bento-shadow amg-service-card">
 <div class="flex items-center justify-between gap-4 mb-6">
 <span class="w-12 h-12 rounded-2xl bg-teal-50 text-teal-900 border border-teal-200/70 flex items-center justify-center"><span aria-hidden="true" class="material-symbols-outlined ">construction</span></span>
 <span class="text-label-mono-xs font-label-mono-xs text-on-surface-variant tracking-wider">MODERNIZACIÓN</span>
 </div>
-<h3 class="text-headline-sm font-headline-sm text-primary mb-2">Moderniza procesos sin detener la operación.</h3>
+<div class="service-copy"><h3 class="text-headline-sm font-headline-sm text-primary mb-2">Moderniza procesos sin detener la operación.</h3>
 <p class="text-body-sm font-body-sm text-on-surface-variant leading-relaxed">Migramos datos, ordenamos procesos y capacitamos al equipo para que el cambio no dependa de una persona.</p>
 
 <a class="mt-5 inline-flex items-center gap-1.5 text-body-sm font-body-sm font-medium text-primary" href="#contacto">Conversemos <span aria-hidden="true" class="material-symbols-outlined text-base">arrow_forward</span></a>
-</article>
+<div class="service-extra" id="service-extra-6" hidden><p>Planificamos la migración por etapas, validamos los datos y acompañamos la capacitación y puesta en marcha.</p></div><button type="button" class="service-toggle" aria-expanded="false" aria-controls="service-extra-6">Ver más <span aria-hidden="true">+</span></button></div><span class="service-ink" aria-hidden="true" style="--ink:url(/assets/service-ink-6.webp)"></span></article>
 </div>
 </div>
 </section>
-<section class="py-margin-desktop bg-background border-b border-outline-variant/30 scroll-mt-20" id="proceso">
-<div class="max-w-7xl mx-auto px-gutter-desktop">
+<section class="arch-section py-margin-desktop bg-background border-b border-outline-variant/30 scroll-mt-20" id="proceso" data-arch="process"><div class="arch-layer" aria-hidden="true"><span class="arch-grid"></span><span class="arch-frame"></span><span class="arch-rail left"><span class="arch-glass"></span><span class="arch-glass lower"></span></span><span class="arch-rail right"><span class="arch-glass"></span><span class="arch-glass lower"></span></span></div>
+<div class="arch-content max-w-7xl mx-auto px-gutter-desktop">
 <div class="text-center max-w-2xl mx-auto mb-12">
 <div class="inline-flex items-center gap-2 mb-3">
 <span aria-hidden="true" class="w-2 h-2 rounded-full bg-primary"></span>
@@ -222,8 +225,8 @@
 </div>
 </div>
 </section>
-<section class="py-margin-desktop bg-surface-container-low/70 border-b border-outline-variant/30 scroll-mt-20" id="sistemas">
-<div class="max-w-7xl mx-auto px-gutter-desktop">
+<section class="arch-section py-margin-desktop bg-surface-container-low/70 border-b border-outline-variant/30 scroll-mt-20" id="sistemas" data-arch="product"><div class="arch-layer" aria-hidden="true"><span class="arch-grid"></span><span class="arch-frame"></span><span class="arch-rail left"><span class="arch-glass"></span><span class="arch-glass lower"></span></span><span class="arch-rail right"><span class="arch-glass"></span><span class="arch-glass lower"></span></span></div>
+<div class="arch-content max-w-7xl mx-auto px-gutter-desktop">
 <div class="text-center max-w-2xl mx-auto mb-12">
 <div class="inline-flex items-center gap-2 mb-3">
 <span aria-hidden="true" class="w-2 h-2 rounded-full bg-primary"></span>
@@ -264,8 +267,8 @@
 <p class="text-body-sm font-body-sm text-on-surface-variant text-center max-w-2xl mx-auto mt-6">Los operamos nosotros. Ese es el estándar que llevamos a cada proyecto a medida.</p>
 </div>
 </section>
-<section class="v8 py-margin-desktop bg-background scroll-mt-20" id="contacto">
-<div class="v8-wrap">
+<section class="arch-section v8 py-margin-desktop bg-background scroll-mt-20" id="contacto" data-arch="close"><div class="arch-layer" aria-hidden="true"><span class="arch-grid"></span><span class="arch-frame"></span><span class="arch-rail left"><span class="arch-glass"></span><span class="arch-glass lower"></span></span><span class="arch-rail right"><span class="arch-glass"></span><span class="arch-glass lower"></span></span></div>
+<div class="arch-content v8-wrap">
 <div class="v8-card v8-card--dark">
 <div class="v8-glow" aria-hidden="true"></div>
 <div class="v8-split">
@@ -381,4 +384,8 @@ document.addEventListener('DOMContentLoaded', () => {
   });
 });
 </script>
+<script>(()=>{function align(){document.querySelectorAll('.arch-layer').forEach(layer=>{const grid=layer.querySelector('.arch-grid');if(!grid)return;const r=grid.getBoundingClientRect();const cell=parseFloat(getComputedStyle(grid).backgroundSize);if(!cell)return;const origin=(r.width%cell)/2;layer.querySelectorAll('.arch-glass').forEach(g=>{const b=g.getBoundingClientRect();g.style.setProperty('--grid-x',`${origin-(b.left-r.left)-g.clientLeft}px`);g.style.setProperty('--grid-y',`${-(b.top-r.top)-g.clientTop}px`)})})}let pending=false;function schedule(){if(pending)return;pending=true;requestAnimationFrame(()=>{pending=false;align()})}addEventListener('resize',schedule);addEventListener('load',schedule);if(document.fonts)document.fonts.ready.then(schedule);const ro=new ResizeObserver(schedule);document.querySelectorAll('.arch-layer').forEach(x=>ro.observe(x));schedule()})();</script>
+<script src="/assets/silver-smoke.js" defer></script>
+<script src="/assets/gallery.js" defer></script>
+<script src="/assets/services-art.js" defer></script>
 </body></html>

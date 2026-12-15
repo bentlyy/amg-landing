@@ -95,8 +95,10 @@ footer a { min-height: 24px; display: inline-flex; align-items: center; }
 ]}
 </script>
 <link rel="stylesheet" href="/assets/tailwind.css"/>
+<link rel="stylesheet" href="/assets/architectural.css"/>
+<link rel="stylesheet" href="/assets/gallery.css?v=concrete1"/>
 </head>
-<body class="bg-background text-on-surface antialiased selection:bg-surface-container-high selection:text-primary min-h-screen flex flex-col justify-between">
+<body class="amg-architectural bg-background text-on-surface antialiased selection:bg-surface-container-high selection:text-primary min-h-screen flex flex-col justify-between">
 <!-- ========================================== -->
 <!-- 1. TOP NAVBAR (Shared Component Mapping)  -->
 <!-- ========================================== -->
@@ -148,9 +150,9 @@ footer a { min-height: 24px; display: inline-flex; align-items: center; }
 </div>
 </nav>
 </header>
-<main>
-<section id="software-medida" class="py-margin-desktop bg-background border-b border-outline-variant/30 scroll-mt-20">
-<div class="max-w-7xl mx-auto px-gutter-desktop">
+<main class="gallery-ready" data-gallery="soluciones">
+<section id="software-medida" class="arch-section py-margin-desktop bg-background border-b border-outline-variant/30 scroll-mt-20" data-arch="wide"><div class="arch-layer" aria-hidden="true"><span class="arch-grid"></span><span class="arch-frame"></span><span class="arch-rail left"><span class="arch-glass"></span><span class="arch-glass lower"></span></span><span class="arch-rail right"><span class="arch-glass"></span><span class="arch-glass lower"></span></span></div>
+<div class="arch-content max-w-7xl mx-auto px-gutter-desktop">
 <div class="max-w-3xl mx-auto text-center mb-14">
 <div class="inline-flex items-center gap-2 mb-3"><span class="w-2 h-2 rounded-full bg-primary"></span><span class="text-label-caps font-label-caps text-on-surface-variant tracking-wider">SOLUCIONES A MEDIDA</span></div>
 <h1 class="text-headline-lg font-headline-lg text-primary tracking-tight">De una necesidad a un software que funciona.</h1>
@@ -169,8 +171,8 @@ footer a { min-height: 24px; display: inline-flex; align-items: center; }
 </div>
 </section>
 
-<section id="tipos-soluciones" class="py-margin-desktop bg-surface-container-low/50 border-b border-outline-variant/30 scroll-mt-20">
-<div class="max-w-7xl mx-auto px-gutter-desktop">
+<section id="tipos-soluciones" class="arch-section py-margin-desktop bg-surface-container-low/50 border-b border-outline-variant/30 scroll-mt-20" data-arch="product"><div class="arch-layer" aria-hidden="true"><span class="arch-grid"></span><span class="arch-frame"></span><span class="arch-rail left"><span class="arch-glass"></span><span class="arch-glass lower"></span></span><span class="arch-rail right"><span class="arch-glass"></span><span class="arch-glass lower"></span></span></div>
+<div class="arch-content max-w-7xl mx-auto px-gutter-desktop">
 <div class="max-w-2xl mb-12"><div class="inline-flex items-center gap-2 mb-3"><span class="w-2 h-2 rounded-full bg-primary"></span><span class="text-label-caps font-label-caps text-on-surface-variant tracking-wider">QUÉ PODEMOS DESARROLLAR</span></div><h2 class="text-headline-lg font-headline-lg text-primary tracking-tight">Soluciones para diferentes desafíos.</h2><p class="text-body-md font-body-md text-on-surface-variant mt-4">Abordamos proyectos de distinta escala y complejidad, desde herramientas específicas hasta plataformas que conectan múltiples procesos.</p></div>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
 <article class="group p-7 bg-surface-container-lowest rounded-2xl border border-outline-variant/50 bento-shadow hover:border-primary/40 transition-colors"><div class="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center mb-5"><span class="material-symbols-outlined text-primary text-2xl">dashboard</span></div><h3 class="text-headline-sm font-headline-sm text-primary mb-2">Sistemas de gestión</h3><p class="text-body-sm font-body-sm text-on-surface-variant leading-relaxed">Plataformas para administrar operaciones, organizar información y centralizar procesos internos.</p></article>
@@ -181,8 +183,8 @@ footer a { min-height: 24px; display: inline-flex; align-items: center; }
 </div>
 </section>
 
-<section id="preguntas-frecuentes" class="py-margin-desktop bg-background border-b border-outline-variant/30 scroll-mt-20">
-<div class="max-w-4xl mx-auto px-gutter-desktop">
+<section id="preguntas-frecuentes" class="arch-section py-margin-desktop bg-background border-b border-outline-variant/30 scroll-mt-20" data-arch="quiet"><div class="arch-layer" aria-hidden="true"><span class="arch-grid"></span><span class="arch-frame"></span><span class="arch-rail left"><span class="arch-glass"></span><span class="arch-glass lower"></span></span><span class="arch-rail right"><span class="arch-glass"></span><span class="arch-glass lower"></span></span></div>
+<div class="arch-content max-w-4xl mx-auto px-gutter-desktop">
 <div class="text-center mb-10"><div class="inline-flex items-center gap-2 mb-3"><span class="w-2 h-2 rounded-full bg-primary"></span><span class="text-label-caps font-label-caps text-on-surface-variant tracking-wider">PREGUNTAS FRECUENTES</span></div><h2 class="text-headline-lg font-headline-lg text-primary tracking-tight">Antes de comenzar tu proyecto.</h2><p class="text-body-md font-body-md text-on-surface-variant mt-3">Algunas respuestas para entender cómo trabajamos.</p></div>
 <div class="space-y-3">
 <details class="group bg-surface-container-lowest rounded-xl border border-outline-variant/50 p-5"><summary class="flex items-center justify-between gap-4 cursor-pointer list-none"><h3 class="text-body-md font-body-md font-semibold text-primary">¿Necesito tener definida la idea antes de comenzar?</h3><span class="material-symbols-outlined text-primary">expand_more</span></summary><p class="text-body-sm font-body-sm text-on-surface-variant leading-relaxed mt-4">No necesariamente. Podemos partir de una necesidad, un proceso que quieras mejorar o una idea inicial. Te ayudamos a definir el alcance y las características que debería tener la solución.</p></details>
@@ -193,8 +195,8 @@ footer a { min-height: 24px; display: inline-flex; align-items: center; }
 </div>
 </section>
 
-<section id="contacto-proyecto" class="py-margin-desktop bg-surface-container-low/50 scroll-mt-20">
-<div class="max-w-5xl mx-auto px-gutter-desktop">
+<section id="contacto-proyecto" class="arch-section py-margin-desktop bg-surface-container-low/50 scroll-mt-20" data-arch="close"><div class="arch-layer" aria-hidden="true"><span class="arch-grid"></span><span class="arch-frame"></span><span class="arch-rail left"><span class="arch-glass"></span><span class="arch-glass lower"></span></span><span class="arch-rail right"><span class="arch-glass"></span><span class="arch-glass lower"></span></span></div>
+<div class="arch-content max-w-5xl mx-auto px-gutter-desktop">
 <div class="relative overflow-hidden rounded-3xl bg-primary-container p-8 md:p-10 text-on-primary">
 <div class="absolute -right-20 -top-20 w-72 h-72 rounded-full border border-on-primary/40 pointer-events-none"></div>
 <div class="absolute -right-8 -top-8 w-48 h-48 rounded-full border border-on-primary/40 pointer-events-none"></div>
@@ -291,4 +293,7 @@ footer a { min-height: 24px; display: inline-flex; align-items: center; }
     });
   </script>
 
+<script>(()=>{function align(){document.querySelectorAll('.arch-layer').forEach(layer=>{const grid=layer.querySelector('.arch-grid');if(!grid)return;const r=grid.getBoundingClientRect();const cell=parseFloat(getComputedStyle(grid).backgroundSize);if(!cell)return;const origin=(r.width%cell)/2;layer.querySelectorAll('.arch-glass').forEach(g=>{const b=g.getBoundingClientRect();g.style.setProperty('--grid-x',`${origin-(b.left-r.left)-g.clientLeft}px`);g.style.setProperty('--grid-y',`${-(b.top-r.top)-g.clientTop}px`)})})}let pending=false;function schedule(){if(pending)return;pending=true;requestAnimationFrame(()=>{pending=false;align()})}addEventListener('resize',schedule);addEventListener('load',schedule);if(document.fonts)document.fonts.ready.then(schedule);const ro=new ResizeObserver(schedule);document.querySelectorAll('.arch-layer').forEach(x=>ro.observe(x));schedule()})();</script>
+<script src="/assets/silver-smoke.js" defer></script>
+<script src="/assets/gallery.js" defer></script>
 </body></html>

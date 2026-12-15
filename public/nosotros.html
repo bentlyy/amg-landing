@@ -95,8 +95,10 @@ footer a { min-height: 24px; display: inline-flex; align-items: center; }
 ]}
 </script>
 <link rel="stylesheet" href="/assets/tailwind.css"/>
+<link rel="stylesheet" href="/assets/architectural.css"/>
+<link rel="stylesheet" href="/assets/gallery.css?v=concrete1"/>
 </head>
-<body class="bg-background text-on-surface antialiased selection:bg-surface-container-high selection:text-primary min-h-screen flex flex-col justify-between">
+<body class="amg-architectural bg-background text-on-surface antialiased selection:bg-surface-container-high selection:text-primary min-h-screen flex flex-col justify-between">
 <!-- ========================================== -->
 <!-- 1. TOP NAVBAR (Shared Component Mapping)  -->
 <!-- ========================================== -->
@@ -148,9 +150,9 @@ footer a { min-height: 24px; display: inline-flex; align-items: center; }
 </div>
 </nav>
 </header>
-<main>
-<section class="py-margin-desktop bg-surface-container-low/70 border-b border-outline-variant/30 scroll-mt-20" id="sobre-amg">
-<div class="max-w-7xl mx-auto px-gutter-desktop">
+<main class="gallery-ready" data-gallery="nosotros">
+<section class="arch-section py-margin-desktop bg-surface-container-low/70 border-b border-outline-variant/30 scroll-mt-20" id="sobre-amg" data-arch="wide"><div class="arch-layer" aria-hidden="true"><span class="arch-grid"></span><span class="arch-frame"></span><span class="arch-rail left"><span class="arch-glass"></span><span class="arch-glass lower"></span></span><span class="arch-rail right"><span class="arch-glass"></span><span class="arch-glass lower"></span></span></div>
+<div class="arch-content max-w-7xl mx-auto px-gutter-desktop">
 <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-start">
 <div>
 <div class="inline-flex items-center gap-2 mb-3">
@@ -171,8 +173,8 @@ footer a { min-height: 24px; display: inline-flex; align-items: center; }
 </div>
 </section>
 
-<section class="py-margin-desktop bg-background border-b border-outline-variant/30 scroll-mt-20" id="que-es-amg">
-<div class="max-w-7xl mx-auto px-gutter-desktop">
+<section class="arch-section py-margin-desktop bg-background border-b border-outline-variant/30 scroll-mt-20" id="que-es-amg" data-arch="product"><div class="arch-layer" aria-hidden="true"><span class="arch-grid"></span><span class="arch-frame"></span><span class="arch-rail left"><span class="arch-glass"></span><span class="arch-glass lower"></span></span><span class="arch-rail right"><span class="arch-glass"></span><span class="arch-glass lower"></span></span></div>
+<div class="arch-content max-w-7xl mx-auto px-gutter-desktop">
 <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
 <div>
 <div class="inline-flex items-center gap-2 mb-3">
@@ -201,8 +203,8 @@ footer a { min-height: 24px; display: inline-flex; align-items: center; }
 </div>
 </section>
 
-<section class="py-margin-desktop bg-background border-b border-outline-variant/30 scroll-mt-20" id="por-que-amg">
-<div class="max-w-7xl mx-auto px-gutter-desktop">
+<section class="arch-section py-margin-desktop bg-background border-b border-outline-variant/30 scroll-mt-20" id="por-que-amg" data-arch="process"><div class="arch-layer" aria-hidden="true"><span class="arch-grid"></span><span class="arch-frame"></span><span class="arch-rail left"><span class="arch-glass"></span><span class="arch-glass lower"></span></span><span class="arch-rail right"><span class="arch-glass"></span><span class="arch-glass lower"></span></span></div>
+<div class="arch-content max-w-7xl mx-auto px-gutter-desktop">
 <div class="text-center max-w-2xl mx-auto mb-12">
 <div class="inline-flex items-center gap-2 mb-3"><span aria-hidden="true" class="w-2 h-2 rounded-full bg-primary"></span><span class="text-label-caps font-label-caps text-on-surface-variant tracking-wider">POR QUÉ AMG</span></div>
 <h2 class="text-headline-lg font-headline-lg text-primary tracking-tight">Tecnología bien pensada. Resultados que importan.</h2>
@@ -219,8 +221,8 @@ footer a { min-height: 24px; display: inline-flex; align-items: center; }
 </div>
 </section>
 
-<section class="py-margin-desktop bg-background scroll-mt-20" id="contacto">
-<div class="max-w-7xl mx-auto px-gutter-desktop">
+<section class="arch-section py-margin-desktop bg-background scroll-mt-20" id="contacto" data-arch="close"><div class="arch-layer" aria-hidden="true"><span class="arch-grid"></span><span class="arch-frame"></span><span class="arch-rail left"><span class="arch-glass"></span><span class="arch-glass lower"></span></span><span class="arch-rail right"><span class="arch-glass"></span><span class="arch-glass lower"></span></span></div>
+<div class="arch-content max-w-7xl mx-auto px-gutter-desktop">
 <div class="p-8 md:p-10 bg-primary-container rounded-3xl flex flex-col md:flex-row md:items-center justify-between gap-6">
 <div class="max-w-xl">
 <h2 class="text-headline-md font-headline-md text-on-primary tracking-tight">¿Quieres ver AMG en acción?</h2>
@@ -314,4 +316,7 @@ footer a { min-height: 24px; display: inline-flex; align-items: center; }
     });
   </script>
 
+<script>(()=>{function align(){document.querySelectorAll('.arch-layer').forEach(layer=>{const grid=layer.querySelector('.arch-grid');if(!grid)return;const r=grid.getBoundingClientRect();const cell=parseFloat(getComputedStyle(grid).backgroundSize);if(!cell)return;const origin=(r.width%cell)/2;layer.querySelectorAll('.arch-glass').forEach(g=>{const b=g.getBoundingClientRect();g.style.setProperty('--grid-x',`${origin-(b.left-r.left)-g.clientLeft}px`);g.style.setProperty('--grid-y',`${-(b.top-r.top)-g.clientTop}px`)})})}let pending=false;function schedule(){if(pending)return;pending=true;requestAnimationFrame(()=>{pending=false;align()})}addEventListener('resize',schedule);addEventListener('load',schedule);if(document.fonts)document.fonts.ready.then(schedule);const ro=new ResizeObserver(schedule);document.querySelectorAll('.arch-layer').forEach(x=>ro.observe(x));schedule()})();</script>
+<script src="/assets/silver-smoke.js" defer></script>
+<script src="/assets/gallery.js" defer></script>
 </body></html>
