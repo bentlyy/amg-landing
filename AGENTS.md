@@ -14,7 +14,7 @@ Contexto exclusivo de `apps/landing`. No aplica al Core ni a los productos.
 - `public/assets/tailwind.css`: Tailwind v3.4.17 ya compilado.
 - `public/assets/landing.css`: CSS propio de la landing, se carga después de Tailwind.
 - `public/assets/site.js`: tabs de programas en `sistemas.html`.
-- `src/tailwind.css`: directivas fuente de Tailwind. No hay build configurado ni dependencias en `package.json`.
+- `src/tailwind.css`: directivas fuente de Tailwind. No hay compilación de frontend ni dependencias externas; build valida SEO.
 - `src/server.mjs`: estáticos, URLs limpias (`/sistemas` → `sistemas.html`), redirects legacy y proxy `/api`.
 - `functions/api/[[path]].js`: proxy `/api/*` en Cloudflare Pages hacia `https://auth.amgdeveloper.cl`.
 - `public/_redirects`: redirects de Pages; debe mantenerse alineado con `legacyRedirects` de `src/server.mjs`.
@@ -38,8 +38,8 @@ Contexto exclusivo de `apps/landing`. No aplica al Core ni a los productos.
 - Posicionamiento: software a medida para ventas, inventario, agenda, cobros, producción y datos.
 - Secciones principales: `#inicio`, `#servicios`, `#proceso`, `#sistemas`, `#contacto`.
 - Navbar consistente en toda la landing: `Inicio`, `Soluciones`, `Sistemas`, `Quiénes somos`; `Soluciones` apunta a `/soluciones` y `Sistemas` a `/sistemas`, no a secciones internas que cambien entre páginas.
-- El formulario de contacto no tiene backend. `[data-mail-form]` arma un `mailto:` a `garayaa0606@gmail.com` usando `data-subject`.
-- Teléfono visible: `+56 9 5381 8617` (`tel:+56953818617`). No hay WhatsApp en la landing actual.
+- El formulario de contacto no tiene backend. `[data-mail-form]` arma un `mailto:` a `alejandro@amgdeveloper.cl` usando `data-subject`.
+- Teléfono visible: `+56 9 3540 1714` (`tel:+56935401714`). WhatsApp corporativo en páginas que lo ofrecen.
 - Un envío real requeriría endpoint propio, validación y antispam; no simular que el formulario “envía” sin backend.
 - CTAs de header, menú móvil y hero deben apuntar a `#contacto`.
 
@@ -50,7 +50,7 @@ Contexto exclusivo de `apps/landing`. No aplica al Core ni a los productos.
 - Los archivos viejos (`favicon.ico`, `favicon.svg`, etc.) se conservan por compatibilidad.
 - Los navegadores cachean favicons con fuerza. Si se cambia el icono, usar nombres nuevos o subir la versión del manifest; no confiar solo en sobrescribir el archivo.
 - `site.webmanifest` define nombre, descripción, tema e iconos; se enlaza como `/site.webmanifest?v=2`.
-- `robots.txt` bloquea `/api/` y rutas de auth; `sitemap.xml` lista las páginas públicas. Actualizar `lastmod` en cambios relevantes.
+- `robots.txt` bloquea `/api/`; rutas de identidad antiguas redirigen; `sitemap.xml` lista las páginas públicas. No declarar lastmod sin fechas verificadas.
 - Imagen social: `/og-amg.png`, 1200×630.
 
 ## Diseño
@@ -62,7 +62,7 @@ Contexto exclusivo de `apps/landing`. No aplica al Core ni a los productos.
 - Mantener foco visible, labels, `aria-live` del formulario y menú móvil con `<details>`.
 
 ## Verificación
-- No hay suite de tests ni build real. `npm run build` es un no-op.
+- Ejecutar `npm test` (SEO y smoke test HTTP), `npm run build` valida SEO y `npm run seo:sitemap` regenera sitemap.
 - Chequeo HTTP local: `/`, `/assets/landing.css`, `/favicon-amg.svg`, `/site.webmanifest?v=2`, `/sistemas`, `/soluciones`, `/nosotros`, `/privacy`.
 - Validación visual/DOM con Chrome DevTools en `127.0.0.1:9223`.
 - Verificar desktop y móvil: sin overflow horizontal, sin errores JS/red, contacto al final, 3 campos requeridos, `mailto:` y `tel:` presentes.
@@ -74,3 +74,8 @@ Contexto exclusivo de `apps/landing`. No aplica al Core ni a los productos.
 - No tocar el Core para cambios visuales de la landing.
 - No imprimir ni commitear secretos.
 - Commitear y desplegar solo cuando el usuario lo pida.
+
+## Arquitectura SEO restaurada (22/12/2026)
+- 34 rutas estáticas públicas con metadatos y canonical propios. Mantener directorios servicios, sistemas, proyectos, recursos y solicitud, y evitar duplicar páginas de marketing en apps privadas.
+- No retirar `public/404.html`: impide fallback SPA de Pages. `public/_routes.json` restringe Functions a API. No configurar www/DNS sin permiso.
+- Revisar `SEO-PUBLICACION.md` antes de publicar. El evento local amg:marketing no envía datos, requiere integración aprobada.

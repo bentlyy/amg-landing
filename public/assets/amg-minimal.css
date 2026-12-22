@@ -46,3 +46,8 @@ body,body.amg-architectural,button,input,textarea,select,[class*="font-"]{font-f
 #servicios .amg-service-card:nth-of-type(4){--art-drop:34%}
 #servicios .amg-service-card:nth-of-type(5){--art-drop:25%}
 #servicios .amg-service-card:nth-of-type(6){--art-drop:42%}
+
+/* Crawlable service links retain the existing card typography. */
+.amg-service-title-link{color:inherit;text-decoration:none}
+.amg-service-title-link:hover,.amg-service-title-link:focus-visible,.amg-seo-link:hover{text-decoration:underline;text-underline-offset:4px}
+.amg-seo-link{font-size:13px;color:inherit;text-underline-offset:4px;margin-top:8px}

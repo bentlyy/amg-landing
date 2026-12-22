@@ -1,27 +1,19 @@
-# AMG Landing (pública)
+# AMG Landing — marketing y SEO
 
-Landing de venta y marketing. No sirve cuenta ni contratación propia: esas rutas se resuelven contra el Core.
+Landing pública independiente, sin autenticación local. Mantiene los archivos, diseño y proxy del proyecto original; suma 29 páginas de contenido (34 en total). No sustituye ninguna aplicación, el portafolio, Core ni Control Center.
 
-- `public/`: HTML/CSS/assets de la landing.
-- `src/server.mjs`: estáticos con URLs limpias, redirects legacy y proxy `/api` + auth hacia Core (uso local/Docker).
-- `functions/api/[[path]].js`: proxy `/api/*` en Cloudflare Pages hacia `https://auth.amgdeveloper.cl`.
-- `public/_redirects`: rutas de identidad y redirects legacy para Pages.
-- Variables: `AUTH_PUBLIC_URL` (URL pública del Core en enlaces/redirects), `AUTH_INTERNAL_URL` (URL interna para proxy; default igual a pública).
-- Rutas fuera de la landing: `/login`, `/registro`, `/recuperar`, `/reset`, `/verificar-email`, `/invitacion` van al Core.
-- Secciones locales: `/#contacto`, `/#mi-cuenta`, `/#tus-aplicaciones`, `/#apps-contratar`.
-- Legacy: `/productos`, `/prototipos*` y `/contacto` redirigen a páginas locales; `/mi-cuenta`, `/mis-aplicaciones` y `/contratar` redirigen a sus secciones.
-- `/api` se proxea al Core para que el login y el catálogo funcionen en el mismo origen.
+## Local (Node 20+)
 
-## Cloudflare Pages
-
-- Proyecto: `amg-landing` (`https://amg-landing-88k.pages.dev`).
-- Deploy automático: push a `main` ejecuta `.github/workflows/deploy.yml`.
-- Secretos del repo: `CLOUDFLARE_API_TOKEN` y `CLOUDFLARE_ACCOUNT_ID`.
-- Deploy manual: `npm run deploy`.
-- El apex `amgdeveloper.cl` y `www` se sirven desde este proyecto.
-
-### Local
-
-```powershell
-npm run dev          # http://localhost:3000
+```bash
+npm test                # auditoría de metadatos/enlaces y pruebas HTTP
+npm run dev             # http://localhost:3000
+npm run seo:sitemap     # regenerar al cambiar páginas
+npm run build           # auditoría SEO (no compila frontend)
 ```
+
+- HTML estático en public; Node sirve URLs limpias y 404; /api se proxea a Core.
+- Cloudflare Pages proyecto amg-landing, carpeta public, Functions solo /api. Redirecciones en public/_redirects.
+- Variables AUTH_PUBLIC_URL, AUTH_INTERNAL_URL y CORE_URL existentes. No se requieren credenciales para revisar la landing.
+- Las rutas de identidad históricas redirigen como antes; la autenticación sigue en auth.amgdeveloper.cl y los once productos enlazados.
+- El formulario prepara mailto; el visitante debe enviar desde su cliente de correo. No es un lead enviado.
+- Antes de subir a main, revisar SEO-PUBLICACION.md. El workflow ejecuta npm test antes de publicar. El deploy no se realizó en esta entrega.

@@ -42,3 +42,9 @@
 .gallery-shell[data-wall=dark]{background-color:#656b6e;background-image:linear-gradient(#20262b38,#20262b38),url('/assets/concrete-wall.webp');background-size:auto,1648px auto}
 .gallery-shell>.gallery-wall{background:none}
 @media(max-width:900px){.gallery-shell{background-size:1100px auto}.gallery-shell[data-wall=light],.gallery-shell[data-wall=dark]{background-size:auto,1100px auto}}
+
+@media(max-width:900px){
+  .gallery-shell{background-image:url('/assets/concrete-wall-mobile.webp')}
+  .gallery-shell[data-wall=light]{background-image:linear-gradient(#fff3,#fff3),url('/assets/concrete-wall-mobile.webp')}
+  .gallery-shell[data-wall=dark]{background-image:linear-gradient(#20262b38,#20262b38),url('/assets/concrete-wall-mobile.webp')}
+}

@@ -19,6 +19,8 @@ export async function onRequest(context) {
   const upstream = await fetch(target.toString(), init);
   const responseHeaders = new Headers(upstream.headers);
   responseHeaders.delete('connection');
+  responseHeaders.set('X-Robots-Tag', 'noindex');
+  responseHeaders.set('Cache-Control', 'no-store');
 
   return new Response(upstream.body, {
     status: upstream.status,
