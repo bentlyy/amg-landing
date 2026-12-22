@@ -13,7 +13,7 @@ test('landing: local HTTP and canonical paths',async t=>{
  await started;
  const sitemap=await readFile('public/sitemap.xml','utf8');
  const urls=[...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m=>new URL(m[1]));
- assert.equal(urls.length,34);
+ assert.equal(urls.length,29);
  for(const url of urls) await t.test(url.pathname,async()=>{
   const res=await get(url.pathname);assert.equal(res.status,200);
   assert.match(res.headers.get('content-type'),/text\/html/);
@@ -26,10 +26,21 @@ test('landing: local HTTP and canonical paths',async t=>{
  ['/index.html?x=1',301,'/?x=1'],
  ['/soluciones/software-a-medida.html?x=1',301,'/soluciones/software-a-medida?x=1'],
  ['/soluciones/software-a-medida/',301,'/soluciones/software-a-medida'],
- ['/contacto?ref=test',301,'/?ref=test#contacto'],
+ ['/contacto?ref=test',301,'/solicitar-proyecto?ref=test'],
  ['/login',302,'/'],['/registro',302,'/'],['/productos',301,'/sistemas#programas'],
  ]) await t.test('redirect '+path,async()=>{const r=await get(path);assert.equal(r.status,status);assert.equal(r.headers.get('location'),location);});
- for(const path of ['/inexistente-amg','/soluciones/no-existe','/assets/no-existe.js','/404','/404.html','/llms.txt','/_headers','/_routes.json']) await t.test('404 '+path,async()=>{const r=await get(path);assert.equal(r.status,404);assert.equal(r.headers.get('x-robots-tag'),'noindex');assert.match(await r.text(),/Esta página no está disponible/);});
+ const rules=(await readFile('public/_redirects','utf8')).split(/\r?\n/).filter(l=>l.trim()&&!l.startsWith('#')).map(l=>l.trim().split(/\s+/));
+ const seen=new Set();
+ for(const [source,target,status] of rules) {
+  assert.ok(!seen.has(source),'duplicate redirect: '+source);seen.add(source);
+  if(Number(status)!==301)continue;
+  await t.test('migration '+source,async()=>{
+   const [path,fragment]=target.split('#');const expected=path+'?utm_source=seo'+(fragment?'#'+fragment:'');
+   for(const method of ['GET','HEAD']){const r=await get(source+'?utm_source=seo',method);assert.equal(r.status,301);assert.equal(r.headers.get('location'),expected);}
+   if(target.startsWith('/'))assert.equal((await get(path)).status,200,'destination '+target);
+  });
+ }
+ for(const path of ['/terminos','/terminos/','/portafolio/desconocido','/proyectos/desconocido','/inexistente-amg','/soluciones/no-existe','/assets/no-existe.js','/404','/404.html','/llms.txt','/_headers','/_routes.json']) await t.test('404 '+path,async()=>{const r=await get(path);assert.equal(r.status,404);assert.equal(r.headers.get('x-robots-tag'),'noindex');assert.match(await r.text(),/Esta página no está disponible/);});
  for(const path of ['/robots.txt','/sitemap.xml','/assets/landing.css','/assets/contact-events.js','/favicon-amg.svg','/site.webmanifest?v=2','/health']) await t.test('public '+path,async()=>{const r=await get(path);assert.equal(r.status,200);});
  await t.test('non-GET static rejected',async()=>assert.equal((await get('/','POST')).status,405));
  await t.test('API failure explicit (no core running)',async()=>assert.equal((await get('/api/test')).status,502));

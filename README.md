@@ -1,6 +1,6 @@
 # AMG Landing — marketing y SEO
 
-Landing pública independiente, sin autenticación local. Mantiene los archivos, diseño y proxy del proyecto original; suma 29 páginas de contenido (34 en total). No sustituye ninguna aplicación, el portafolio, Core ni Control Center.
+Landing pública independiente, sin autenticación local. Mantiene los archivos, diseño y proxy del proyecto original; mantiene 29 páginas comerciales y de recursos; los 5 casos anteriores se trasladan al portafolio mediante 301. No sustituye ninguna aplicación, el portafolio, Core ni Control Center.
 
 ## Local (Node 20+)
 
@@ -16,4 +16,4 @@ npm run build           # auditoría SEO (no compila frontend)
 - Variables AUTH_PUBLIC_URL, AUTH_INTERNAL_URL y CORE_URL existentes. No se requieren credenciales para revisar la landing.
 - Las rutas de identidad históricas redirigen como antes; la autenticación sigue en auth.amgdeveloper.cl y los once productos enlazados.
 - El formulario prepara mailto; el visitante debe enviar desde su cliente de correo. No es un lead enviado.
-- Antes de subir a main, revisar SEO-PUBLICACION.md. El workflow ejecuta npm test antes de publicar. El deploy no se realizó en esta entrega.
+- Antes de subir a main, revisar SEO-MIGRACION.md (actual) y SEO-PUBLICACION.md (histórico). El workflow ejecuta npm test antes de publicar. El deploy no se realizó en esta entrega.

@@ -1,3 +1,5 @@
+> Documento histórico de la versión anterior de 34 páginas. Para la versión actual de 29 páginas y migración, consultar SEO-MIGRACION.md.
+
 # AMG — Recuperación SEO y publicación controlada
 Fecha: 22/12/2026. Basado en landing(1).rar (versión actual) y páginas preparadas el 15/12. **No es un despliegue ejecutado.**
 

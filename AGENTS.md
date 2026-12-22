@@ -76,6 +76,6 @@ Contexto exclusivo de `apps/landing`. No aplica al Core ni a los productos.
 - Commitear y desplegar solo cuando el usuario lo pida.
 
 ## Arquitectura SEO restaurada (22/12/2026)
-- 34 rutas estáticas públicas con metadatos y canonical propios. Mantener directorios servicios, sistemas, proyectos, recursos y solicitud, y evitar duplicar páginas de marketing en apps privadas.
+- 29 rutas estáticas públicas con metadatos y canonical propios. Proyectos trasladados al portafolio; no recrear páginas de casos en la landing. Mantener directorios soluciones, sistemas, recursos y solicitud.
 - No retirar `public/404.html`: impide fallback SPA de Pages. `public/_routes.json` restringe Functions a API. No configurar www/DNS sin permiso.
-- Revisar `SEO-PUBLICACION.md` antes de publicar. El evento local amg:marketing no envía datos, requiere integración aprobada.
+- Revisar `SEO-MIGRACION.md` antes de publicar; `SEO-PUBLICACION.md` es histórico. El evento local amg:marketing no envía datos, requiere integración aprobada.

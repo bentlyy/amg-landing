@@ -47,6 +47,7 @@ for(const [route,{source}] of pages){
   const kind=m[1].toLowerCase(),tag=m[0],value=attr(tag,kind==='script'||kind==='img'?'src':'href');
   if(!value)continue;
   let u;try{u=new URL(value,base+route)}catch{errors.push(route+': malformed link');continue;}
+  if(u.origin==='https://portafolio.amgdeveloper.cl' && kind==='a' && !['/','/proyectos/amg-suite','/proyectos/vitaria','/proyectos/agrobot-alert','/proyectos/tallerpro','/proyectos/transporte','/proyectos/transportes-don-alfonso'].includes(u.pathname))errors.push(route+': invalid portfolio link '+u.pathname);
   if(u.origin!==base)continue;
   const path=u.pathname;
   if(routes.has(path)){
